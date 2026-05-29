@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Les Petits Plats 🍳
 
-## Getting Started
+Site de recettes développé en **REACT** dans le cadre du **Projet 5** de la formation Développeur IA d'OpenClassrooms.
 
-First, run the development server:
+L'application permet de parcourir 50 recettes via une barre de recherche principale et trois filtres dynamiques (ingrédients, appareils, ustensiles).
+
+## 🚀 Installation
 
 ```bash
+git clone https://github.com/Wdj39/WD.petit.plat.git
+cd WD.petit.plat
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvrir [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## ✨ Fonctionnalités
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- 🔍 Recherche principale (titre, description, ingrédients) à partir de 3 caractères
+- 🏷️ Filtres dynamiques en intersection (ingrédients, appareils, ustensiles)
+- ⚡ Recherche insensible aux accents et à la casse + debounce 300ms
+- 📄 Pages recettes dynamiques (`/recette/[slug]`) et gestion du 404
+- 🖼️ Images optimisées en WebP (gain ~80% vs JPEG)
 
-## Learn More
+## 🛠 Technologies
 
-To learn more about Next.js, take a look at the following resources:
+- **Next.js 16** (App Router, Turbopack)
+- **React 19** (Hooks : `useState`, `useMemo`, `useEffect`)
+- **Tailwind CSS** pour le style
+- **Sharp** pour l'optimisation des images
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📖 Auteur
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Projet réalisé par **Wdj39** - Formation Développeur IA, OpenClassrooms (2026).
