@@ -5,7 +5,7 @@ export default function Banner() {
   return (
     <div className="relative h-24 flex items-center">
       <Image
-        src="/images/Recette27.jpg"
+        src="/images/Recette27.webp"
         alt=""
         fill
         sizes="100vw"

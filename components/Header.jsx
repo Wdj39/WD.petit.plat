@@ -4,7 +4,7 @@ export default function Header({ search, onSearchChange }) {
   return (
     <header className="relative h-[478px] flex flex-col items-center justify-center">
       <Image
-        src="/images/Recette27.jpg"
+        src="/images/Recette27.webp"
         alt="Les Petits Plats"
         fill
         sizes="100vw"

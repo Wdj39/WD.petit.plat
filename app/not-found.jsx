@@ -6,7 +6,7 @@ export default function NotFound() {
     <div className="relative min-h-[calc(100vh-72px)] flex flex-col items-center justify-center">
       {/* Image de fond */}
       <Image
-        src="/images/Recette02.jpg"
+        src="/images/Recette02.webp"
         alt="Page introuvable"
         fill
         sizes="100vw"
